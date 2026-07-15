@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{1a1a1a1a-1111-1111-1111-111111111111}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\core">
+      <UniqueIdentifier>{2a2a2a2a-2222-2222-2222-222222222222}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\memory">
+      <UniqueIdentifier>{3a3a3a3a-3333-3333-3333-333333333333}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render">
+      <UniqueIdentifier>{4a4a4a4a-4444-4444-4444-444444444444}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\sdk">
+      <UniqueIdentifier>{5a5a5a5a-5555-5555-5555-555555555555}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\util">
+      <UniqueIdentifier>{6a6a6a6a-6666-6666-6666-666666666666}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ext">
+      <UniqueIdentifier>{7a7a7a7a-7777-7777-7777-777777777777}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ext\ImGui">
+      <UniqueIdentifier>{8a8a8a8a-8888-8888-8888-888888888888}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\memory\process.cpp">
+      <Filter>src\memory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\entity_loop.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\world_state.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\camera.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sdk\typeinfo_resolve.cpp">
+      <Filter>src\sdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sdk\transform.cpp">
+      <Filter>src\sdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sdk\bones.cpp">
+      <Filter>src\sdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\render\overlay.cpp">
+      <Filter>src\render</Filter>
+    </ClCompile>
+    <ClCompile Include="src\render\esp.cpp">
+      <Filter>src\render</Filter>
+    </ClCompile>
+    <ClCompile Include="src\render\menu.cpp">
+      <Filter>src\render</Filter>
+    </ClCompile>
+    <ClCompile Include="src\render\imgui_compat.cpp">
+      <Filter>src\render</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\ImGui 1.90\imgui.cpp">
+      <Filter>ext\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\ImGui 1.90\imgui_draw.cpp">
+      <Filter>ext\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\ImGui 1.90\imgui_tables.cpp">
+      <Filter>ext\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\ImGui 1.90\imgui_widgets.cpp">
+      <Filter>ext\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\ImGui 1.90\imgui_impl_win32.cpp">
+      <Filter>ext\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\ImGui 1.90\imgui_impl_dx11.cpp">
+      <Filter>ext\ImGui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\camera.hpp" />
+    <ClInclude Include="src\core\entity_loop.hpp" />
+    <ClInclude Include="src\core\world_state.hpp" />
+    <ClInclude Include="src\memory\module_info.hpp" />
+    <ClInclude Include="src\memory\process.hpp" />
+    <ClInclude Include="src\memory\skStr.h" />
+    <ClInclude Include="src\render\esp.hpp" />
+    <ClInclude Include="src\render\menu.hpp" />
+    <ClInclude Include="src\render\overlay.hpp" />
+    <ClInclude Include="src\sdk\bones.hpp" />
+    <ClInclude Include="src\sdk\il2cpp.hpp" />
+    <ClInclude Include="src\sdk\math.hpp" />
+    <ClInclude Include="src\sdk\offsets.hpp" />
+    <ClInclude Include="src\sdk\player.hpp" />
+    <ClInclude Include="src\sdk\transform.hpp" />
+    <ClInclude Include="src\sdk\typeinfo_resolve.hpp" />
+    <ClInclude Include="src\util\log.hpp" />
+    <ClInclude Include="src\util\strings.hpp" />
+    <ClInclude Include="src\hotkey\hotkey.h" />
+    <ClInclude Include="src\hotkey\keys.hpp" />
+    <ClInclude Include="src\window\window.hpp" />
+    <ClInclude Include="ext\xorstr.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
+  </ItemGroup>
+</Project>

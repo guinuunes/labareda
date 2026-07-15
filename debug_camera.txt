@@ -1,0 +1,42 @@
+Configurações de Debug para Camera Drift
+
+Para diagnosticar o drift do ESP, siga estes passos:
+
+1. HABILITAR LOGS DETALHADOS:
+   - No main.cpp, altere `util::g_verbose = false;` para `true`
+   - No camera.cpp, reduza o intervalo de debug logs (mude 100 para 10)
+
+2. TESTAR COM CÂMERA ESTÁTICA:
+   - Fique parado no jogo e observe se o ESP ainda tem drift
+   - Se sim, o problema é na matriz VP ou no WorldToScreen
+   - Se não, o problema é na suavização/atualização da câmera
+
+3. VERIFICAR MATRIZ VP:
+   - Adicione logs para imprimir valores da matriz VP
+   - Compare com valores esperados (última linha ~[0,0,0,1])
+
+4. AJUSTAR FATOR DE SUAVIZAÇÃO:
+   - No main.cpp, altere `float lerp_factor = 0.3f;`
+   - Valores mais altos = menos suavização, mais responsivo
+   - Valores mais baixos = mais suavização, menos "jitter"
+
+5. TESTAR DIFERENTES FOVs:
+   - Use diferentes armas/miras no jogo
+   - Observe se o drift muda com diferentes FOVs
+
+Valores típicos para testes:
+- lerp_factor = 0.2 (muita suavização)
+- lerp_factor = 0.5 (moderada)
+- lerp_factor = 0.8 (pouca suavização)
+- lerp_factor = 1.0 (sem suavização)
+
+Sinais de problema:
+- ESP "pula" quando vira rápido = lerp_factor muito baixo
+- ESP "atrasado" = lerp_factor muito baixo
+- ESP tremendo mesmo parado = problema na matriz VP
+- ESP só erra em certas direções = problema nos cálculos de WorldToScreen
+
+Offsets para verificar (pode variar por versão do Unity):
+- world_to_camera_matrix: 0x2E4 (Camera.worldToCameraMatrix)
+- projection_matrix: 0x324 (Camera.projectionMatrix)
+- camera_component: 0x30 (GameObject -> Camera component)
